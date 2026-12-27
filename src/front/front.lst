@@ -1,0 +1,8 @@
+screen.c
+chips.c
+title.c
+scores.c
+briefing.c
+ending.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c

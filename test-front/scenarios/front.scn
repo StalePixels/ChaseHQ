@@ -1,0 +1,9 @@
+# The front's test program. front.lua starts a screen and presses the keys.
+put $CHQ_NEX /chq/ChaseHQ.nex
+put $CHQ_DSK /chq/CHASEHQ.DSK
+autostart CD "/chq"
+autostart MOVE "CHASEHQ.DSK" TO "Chase HQ.dsk"
+autostart .nexload ChaseHQ.nex
+no-network
+mame -nothrottle
+seconds 45

@@ -1,0 +1,8 @@
+shared.c
+run.c
+sound.c
+../../lib/gitinit2gameshit/src/mem/sp_far16.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_im2_on.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_isr.asm
+../../lib/gitinit2gameshit/src/layer2/sp_l2_show.c
+../../lib/gitinit2gameshit/src/irq/sp_video_is_60hz.c

@@ -1,0 +1,11 @@
+../game/viewset.c
+../game/distance.c
+../game/sprite.c
+../game/tiles.c
+../game/scenery.c
+../game/playerset.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_load.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_mode.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c

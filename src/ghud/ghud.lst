@@ -1,0 +1,7 @@
+../game/hud.c
+../chase/key.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_clip_set.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_transparency_set.c
+../game/tune.c
+../game/effects.c
+../game/roadrows.c
