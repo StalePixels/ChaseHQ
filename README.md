@@ -1,6 +1,18 @@
 # Chase HQ Enhancer
 
-A mod of the Ocean Spectrum game Chase H.Q. for the ZX Spectrum Next. Its start-up is that of SPO/OGE. It needs a Next with 2 MB of RAM.
+A mod of the Ocean Spectrum game Chase H.Q. for the ZX Spectrum Next, with 256-colour pictures. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE). It needs a Next with 2 MB of RAM.
+
+<img src="docs/screenshots/title.png" width="256" height="192" alt="The title screen"> <img src="docs/screenshots/road.png" width="256" height="192" alt="The road in stage 1, with a truck in front of the player's car"> <img src="docs/screenshots/tunnel.png" width="256" height="192" alt="The tunnel in stage 1">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Chase HQ Enhancer](https://spun.nextbestnetwork.com/catalogue/p0bbro). On a Next with SPUN:
+
+```
+.spun get p0bbro
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/p0bbro/download), copy its files to a folder on the SD card, and open `ChaseHQ.nex` in the NextZXOS Browser. The game's page is [www.stalepixels.com/dev/spooge/chase_hq](https://www.stalepixels.com/dev/spooge/chase_hq/).
 
 The first run downloads the original disk image through the Next's WiFi and saves it as `Chase HQ.dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
